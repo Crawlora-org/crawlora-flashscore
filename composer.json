@@ -1,6 +1,6 @@
 {
   "name": "crawlora/flashscore",
-  "description": "Crawlora Flashscore API client with 58 endpoints for scores, match details, competitions, teams, players, odds, and news",
+  "description": "PHP client for Crawlora's hosted Flashscore API. Access scores, match details, competitions, teams, players, odds, and news.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -42,6 +42,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=flashscore-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-flashscore",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=flashscore-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-flashscore/blob/main/php/README.md"
   }
 }
