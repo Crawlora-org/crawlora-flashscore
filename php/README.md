@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted Flashscore API at `https://api.crawlora.net/api/v1`. It exposes 58 endpoints covering scores, match details, competitions, teams, players, odds, and news. It does not call or scrape Flashscore directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=flashscore-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=flashscore-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=flashscore-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=flashscore-php-pricing)
+
 ## Install
 
 ```sh
